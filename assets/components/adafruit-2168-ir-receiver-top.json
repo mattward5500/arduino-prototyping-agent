@@ -1,0 +1,40 @@
+{
+ "part": "Adafruit #2168 IR break-beam receiver (5 mm), 3 leads",
+ "image": "adafruit-2168-ir-receiver-top.png",
+ "size_px": [
+  232,
+  88
+ ],
+ "scale_px_per_mm": 8.0,
+ "orientation": "Top view. 5 mm IR lens faces +x (right); cable leaves the body toward -x (left).",
+ "source": {
+  "kind": "drawn by Claude",
+  "why": "No top-down image in the project files; Adafruit's product photos are angled and their reuse terms were not confirmed."
+ },
+ "license": "Original drawing for this project; no third-party content.",
+ "verified": "Lead colours and count from Adafruit product 2168 page and the IR Breakbeam Sensors guide. Body size and lead order at the body are illustrative, not measured.",
+ "pins": {
+  "white": {
+   "xy": [
+    4.0,
+    28.0
+   ],
+   "note": "cable exit stub; the 250 mm lead continues from here and ends in a header pin"
+  },
+  "red": {
+   "xy": [
+    4.0,
+    44.0
+   ],
+   "note": "cable exit stub; the 250 mm lead continues from here and ends in a header pin"
+  },
+  "black": {
+   "xy": [
+    4.0,
+    60.0
+   ],
+   "note": "cable exit stub; the 250 mm lead continues from here and ends in a header pin"
+  }
+ },
+ "unwired": true
+}

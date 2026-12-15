@@ -1,0 +1,247 @@
+{
+ "part": "Arduino UNO R4 WiFi",
+ "sku": "ABX00087",
+ "image": "uno-r4-wifi-abx00087-top.png",
+ "size_px": [
+  581,
+  444
+ ],
+ "scale_px_per_mm": 8.0,
+ "orientation": "Component side up. USB-C and DC jack on the left edge, JDIGITAL header along the top edge, JANALOG (power + analog) header along the bottom edge.",
+ "source": {
+  "kind": "manufacturer image",
+  "file": "content/hardware/uno/boards/uno-r4-wifi/image.svg",
+  "repo": "https://github.com/arduino/docs-content",
+  "commit": "05030db859aca6a949e0e0535fa0dec8678cdaea",
+  "rendered": "headless Chrome, scaled so the 6.59-unit header pitch = 2.54 mm = 20.32 px"
+ },
+ "license": "CC BY-SA 4.0 (Arduino docs-content LICENSE.md). Attribute Arduino; share derivatives under the same licence.",
+ "pin_order_source": "content/hardware/uno/boards/uno-r4-wifi/datasheet/en-datasheet.md, sections 12.1 Analog and 12.2 Digital",
+ "pins": {
+  "JDIGITAL.1": {
+   "label": "SCL",
+   "xy": [
+    175.8,
+    28.2
+   ]
+  },
+  "JDIGITAL.2": {
+   "label": "SDA",
+   "xy": [
+    196.1,
+    28.2
+   ]
+  },
+  "JDIGITAL.3": {
+   "label": "AREF",
+   "xy": [
+    216.4,
+    28.2
+   ]
+  },
+  "JDIGITAL.4": {
+   "label": "GND",
+   "xy": [
+    236.7,
+    28.2
+   ]
+  },
+  "JDIGITAL.5": {
+   "label": "D13",
+   "xy": [
+    257.1,
+    28.2
+   ]
+  },
+  "JDIGITAL.6": {
+   "label": "D12",
+   "xy": [
+    277.2,
+    28.2
+   ]
+  },
+  "JDIGITAL.7": {
+   "label": "D11",
+   "xy": [
+    297.5,
+    28.2
+   ]
+  },
+  "JDIGITAL.8": {
+   "label": "D10",
+   "xy": [
+    317.8,
+    28.2
+   ]
+  },
+  "JDIGITAL.9": {
+   "label": "D9",
+   "xy": [
+    338.1,
+    28.2
+   ]
+  },
+  "JDIGITAL.10": {
+   "label": "D8",
+   "xy": [
+    358.4,
+    28.2
+   ]
+  },
+  "JDIGITAL.11": {
+   "label": "D7",
+   "xy": [
+    391.1,
+    28.2
+   ]
+  },
+  "JDIGITAL.12": {
+   "label": "D6",
+   "xy": [
+    411.4,
+    28.2
+   ]
+  },
+  "JDIGITAL.13": {
+   "label": "D5",
+   "xy": [
+    431.8,
+    28.2
+   ]
+  },
+  "JDIGITAL.14": {
+   "label": "D4",
+   "xy": [
+    452.1,
+    28.2
+   ]
+  },
+  "JDIGITAL.15": {
+   "label": "D3",
+   "xy": [
+    472.2,
+    28.2
+   ]
+  },
+  "JDIGITAL.16": {
+   "label": "D2",
+   "xy": [
+    492.5,
+    28.2
+   ]
+  },
+  "JDIGITAL.17": {
+   "label": "D1",
+   "xy": [
+    512.8,
+    28.2
+   ]
+  },
+  "JDIGITAL.18": {
+   "label": "D0",
+   "xy": [
+    533.1,
+    28.2
+   ]
+  },
+  "JANALOG.1": {
+   "label": "BOOT",
+   "xy": [
+    249.2,
+    413.8
+   ]
+  },
+  "JANALOG.2": {
+   "label": "IOREF",
+   "xy": [
+    269.4,
+    413.8
+   ]
+  },
+  "JANALOG.3": {
+   "label": "RESET",
+   "xy": [
+    289.6,
+    413.8
+   ]
+  },
+  "JANALOG.4": {
+   "label": "3V3",
+   "xy": [
+    309.9,
+    413.8
+   ]
+  },
+  "JANALOG.5": {
+   "label": "5V",
+   "xy": [
+    330.2,
+    413.8
+   ]
+  },
+  "JANALOG.6": {
+   "label": "GND",
+   "xy": [
+    350.5,
+    413.8
+   ]
+  },
+  "JANALOG.7": {
+   "label": "GND",
+   "xy": [
+    370.8,
+    413.8
+   ]
+  },
+  "JANALOG.8": {
+   "label": "VIN",
+   "xy": [
+    391.1,
+    413.8
+   ]
+  },
+  "JANALOG.9": {
+   "label": "A0",
+   "xy": [
+    431.7,
+    413.8
+   ]
+  },
+  "JANALOG.10": {
+   "label": "A1",
+   "xy": [
+    452.0,
+    413.8
+   ]
+  },
+  "JANALOG.11": {
+   "label": "A2",
+   "xy": [
+    472.4,
+    413.8
+   ]
+  },
+  "JANALOG.12": {
+   "label": "A3",
+   "xy": [
+    492.7,
+    413.8
+   ]
+  },
+  "JANALOG.13": {
+   "label": "A4",
+   "xy": [
+    513.0,
+    413.8
+   ]
+  },
+  "JANALOG.14": {
+   "label": "A5",
+   "xy": [
+    533.3,
+    413.8
+   ]
+  }
+ },
+ "unwired": true
+}
