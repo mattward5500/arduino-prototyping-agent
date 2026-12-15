@@ -1,0 +1,33 @@
+from	to	wire	voltage	purpose	stage
+UNO 5V (JANALOG pin 5)	Right + rail, beside strip 40	red jumper	5 V (about 4.7 V on USB)	Sensor supply	1
+UNO GND (JANALOG pin 6)	Right - rail, beside strip 41	black jumper	0 V	Common ground	1
+UNO D2 (JDIGITAL)	Hole 37a	orange jumper	5 V logic, INPUT_PULLUP	String A signal (C4 / MIDI 60)	1
+#2168 receiver A, white lead	Hole 37e	sensor lead + F-M extension	open-collector out	Signal to D2 through strip 37	1
+#2168 receiver A, red lead	Right + rail, beside strip 38	sensor lead + F-M extension	5 V	Receiver supply	1
+#2168 receiver A, black lead	Right - rail, beside strip 39	sensor lead + F-M extension	0 V	Receiver ground	1
+#2168 emitter A, black lead	Right - rail, beside strip 2	sensor lead + F-M extension	0 V	Emitter ground	1
+#2168 emitter A, red lead	Right + rail, beside strip 3	sensor lead + F-M extension	5 V	Emitter supply	1
+UNO D3 (JDIGITAL)	Hole 31a	yellow jumper	5 V logic, INPUT_PULLUP	String B signal (D4 / MIDI 62)	2
+#2168 receiver B, white lead	Hole 31e	sensor lead + F-M extension	open-collector out	Signal to D3 through strip 31	2
+#2168 receiver B, red lead	Right + rail, beside strip 32	sensor lead + F-M extension	5 V	Receiver supply	2
+#2168 receiver B, black lead	Right - rail, beside strip 33	sensor lead + F-M extension	0 V	Receiver ground	2
+#2168 emitter B, black lead	Right - rail, beside strip 4	sensor lead + F-M extension	0 V	Emitter ground	2
+#2168 emitter B, red lead	Right + rail, beside strip 5	sensor lead + F-M extension	5 V	Emitter supply	2
+UNO D4 (JDIGITAL)	Hole 25a	green jumper	5 V logic, INPUT_PULLUP	String C signal (E4 / MIDI 64)	3
+UNO D5 (JDIGITAL)	Hole 19a	blue jumper	5 V logic, INPUT_PULLUP	String D signal (G4 / MIDI 67)	3
+UNO D6 (JDIGITAL)	Hole 13a	purple jumper	5 V logic, INPUT_PULLUP	String E signal (A4 / MIDI 69)	3
+#2168 receiver C, white lead	Hole 25e	sensor lead + F-M extension	open-collector out	Signal to D4 through strip 25	3
+#2168 receiver C, red lead	Right + rail, beside strip 26	sensor lead + F-M extension	5 V	Receiver supply	3
+#2168 receiver C, black lead	Right - rail, beside strip 27	sensor lead + F-M extension	0 V	Receiver ground	3
+#2168 receiver D, white lead	Hole 19e	sensor lead + F-M extension	open-collector out	Signal to D5 through strip 19	3
+#2168 receiver D, red lead	Right + rail, beside strip 20	sensor lead + F-M extension	5 V	Receiver supply	3
+#2168 receiver D, black lead	Right - rail, beside strip 21	sensor lead + F-M extension	0 V	Receiver ground	3
+#2168 receiver E, white lead	Hole 13e	sensor lead + F-M extension	open-collector out	Signal to D6 through strip 13	3
+#2168 receiver E, red lead	Right + rail, beside strip 14	sensor lead + F-M extension	5 V	Receiver supply	3
+#2168 receiver E, black lead	Right - rail, beside strip 15	sensor lead + F-M extension	0 V	Receiver ground	3
+#2168 emitter C, black lead	Right - rail, beside strip 6	sensor lead + F-M extension	0 V	Emitter ground	3
+#2168 emitter C, red lead	Right + rail, beside strip 8	sensor lead + F-M extension	5 V	Emitter supply	3
+#2168 emitter D, black lead	Right - rail, beside strip 9	sensor lead + F-M extension	0 V	Emitter ground	3
+#2168 emitter D, red lead	Right + rail, beside strip 10	sensor lead + F-M extension	5 V	Emitter supply	3
+#2168 emitter E, black lead	Right - rail, beside strip 11	sensor lead + F-M extension	0 V	Emitter ground	3
+#2168 emitter E, red lead	Right + rail, beside strip 12	sensor lead + F-M extension	5 V	Emitter supply	3
